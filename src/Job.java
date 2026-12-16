@@ -6,8 +6,8 @@ public class Job {
     private int requiredGraduationYear;
     
     public Job(String company, String role, double minimumPercentage, int maximumBacklogs, int requiredGraduationYear) {
-        Company = company;
-        Role = role;
+        this.Company = company;
+        this.Role = role;
         this.minimumPercentage = minimumPercentage;
         this.maximumBacklogs = maximumBacklogs;
         this.requiredGraduationYear = requiredGraduationYear;
